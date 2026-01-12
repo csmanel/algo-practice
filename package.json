@@ -1,0 +1,17 @@
+{
+  "name": "algo-practice",
+  "version": "1.0.0",
+  "description": "Algorithm practice repository with JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": ["algorithms", "practice", "leetcode", "coding-problems"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

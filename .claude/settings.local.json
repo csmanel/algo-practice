@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(md problemsarrays problemsstrings problemslinked-lists problemstrees problemsgraphs problemsdynamic-programming problemssorting problemssearching)",
+      "Bash(exit 0)"
+    ]
+  }
+}
